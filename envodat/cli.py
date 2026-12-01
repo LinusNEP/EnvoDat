@@ -1,4 +1,4 @@
-"""Command-line interface: ``envodat <command>``."""
+"""EnvoDat command-line interface: ``envodat <command>``."""
 
 import argparse
 import sys
