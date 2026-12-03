@@ -29,6 +29,7 @@ html_theme = "sphinx_rtd_theme"
 html_title = "EnvoDat Dataset Documentation"
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
+html_show_sphinx = False  
 html_theme_options = {"navigation_depth": 3, "collapse_navigation": False}
 html_context = {
     "display_github": True,
